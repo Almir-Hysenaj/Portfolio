@@ -1,12 +1,32 @@
 import WordleImage from '../assets/projects/wordle.png';
 import WeatherAppImage from '../assets/projects/weather-app.png';
-import ToDoListImage from '../assets/projects/todo-list.png';
+import MealRecommendationImage from '../assets/projects/meal-recommendation.png';
 
 export const projects = [
   {
+    title: 'Meal Recommendation System',
+    description:
+      'A personalised meal recommendation system that recommends meals based on dietary preferences, nutritional goals, and budget.',
+    tech: [
+      'React',
+      'TypeScript',
+      'Node.js',
+      'Python',
+      'Pandas',
+      'NumPy',
+      'PostgreSQL',
+      'Docker',
+      'AWS',
+    ],
+    github: 'https://github.com/Almir-Hysenaj/meal-planner',
+    demo: 'https://meal-planner-tan-six.vercel.app',
+    image: MealRecommendationImage,
+  },
+  {
     title: 'Wordle Clone',
-    description: 'A recreation of the popular game Wordle',
-    tech: ['React', 'API', 'TypeScript', 'Tailwind'],
+    description:
+      'A recreation of the popular Wordle game with a responsive interface and API integration.',
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'API'],
     github: 'https://github.com/Almir-Hysenaj/Wordle',
     demo: 'https://almir-hysenaj.github.io/Wordle/',
     image: WordleImage,
@@ -14,19 +34,10 @@ export const projects = [
   {
     title: 'Weather App',
     description:
-      'A web app that displays current weather information for any location.',
-    tech: ['React', 'API', 'TypeScript', 'Tailwind'],
+      'A responsive weather application that displays current weather information for locations using an external API.',
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'API'],
     github: 'https://github.com/Almir-Hysenaj/Weather-App',
     demo: 'https://almir-hysenaj.github.io/Weather-App/',
     image: WeatherAppImage,
-  },
-  {
-    title: 'To-Do List App',
-    description:
-      'A web-based to-do list that allows users to manage their tasks efficiently.',
-    tech: ['JavaScript', 'HTML', 'CSS'],
-    github: 'https://github.com/Almir-Hysenaj/ToDo-List-DOM',
-    demo: 'https://almir-hysenaj.github.io/ToDo-List-DOM/',
-    image: ToDoListImage,
   },
 ];

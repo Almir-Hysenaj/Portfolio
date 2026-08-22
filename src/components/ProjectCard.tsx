@@ -16,39 +16,64 @@ const ProjectCard: React.FC<ProjectProps> = ({
   image,
 }) => {
   return (
-    <div className="bg-gray-900/75 p-6 rounded-lg shadow-md hover:shadow-lg transition max-w-2xl mx-auto">
+    <div className="group flex flex-col bg-[#1A1A1A] border border-[#2c2c2c] rounded-lg overflow-hidden shadow-md transition-all duration-300 hover:bg-[#202020] hover:-translate-y-1">
       {/* Image */}
       {image && (
-        <div className="w-full aspect-video overflow-hidden rounded-md mb-4">
-          <img src={image} alt={title} className="w-full h-full object-cover" />
+        <div className="w-full aspect-video overflow-hidden">
+          <img
+            src={image}
+            alt={title}
+            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+          />
         </div>
       )}
 
-      {/* Title, description and tech used */}
-      <h3 className="text-2xl font-semibold mb-2 text-teal-600">{title}</h3>
-      <p className="text-gray-300 mb-4">{description}</p>
-      <p className="text-gray-400 mb-4">Tech: {tech.join(', ')}</p>
+      {/* Content */}
+      <div className="flex flex-col flex-1 p-5 sm:p-6">
+        <h3 className="text-xl sm:text-2xl font-semibold text-white mb-3">
+          {title}
+        </h3>
 
-      {/* GitHub and Demo links */}
-      <div className="flex space-x-4">
-        {github && (
-          <a
-            href={github}
-            target="_blank"
-            className="text-teal-700 hover:underline"
-          >
-            GitHub
-          </a>
-        )}
-        {demo && (
-          <a
-            href={demo}
-            target="_blank"
-            className="text-teal-700 hover:underline"
-          >
-            Live Demo
-          </a>
-        )}
+        <p className="text-sm sm:text-base text-gray-300 leading-relaxed mb-5">
+          {description}
+        </p>
+
+        {/* Technologies */}
+        <div className="flex flex-wrap gap-2 mb-6">
+          {tech.map((item) => (
+            <span
+              key={item}
+              className="px-3 py-1 text-xs sm:text-sm rounded-md bg-[#252525] text-gray-300 border border-[#3d3d3d]"
+            >
+              {item}
+            </span>
+          ))}
+        </div>
+
+        {/* Links */}
+        <div className="flex items-center gap-5 mt-auto">
+          {github && (
+            <a
+              href={github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-medium text-gray-300 hover:text-teal-400 transition-colors"
+            >
+              GitHub →
+            </a>
+          )}
+
+          {demo && (
+            <a
+              href={demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-medium text-gray-300 hover:text-teal-400 transition-colors"
+            >
+              Live Demo →
+            </a>
+          )}
+        </div>
       </div>
     </div>
   );
