@@ -3,7 +3,7 @@ import ProjectCard from './ProjectCard';
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-20 px-6 sm:px-8 md:px-20">
+    <section id="projects" className="scroll-mt-24 py-20 px-6 sm:px-8 md:px-20">
       {/* Section title */}
       <h2 className="text-white text-center text-[clamp(2rem,4vw,3rem)] font-bold tracking-tight mb-14">
         My Projects

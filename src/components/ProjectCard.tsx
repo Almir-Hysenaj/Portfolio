@@ -1,3 +1,5 @@
+import { motion } from 'motion/react';
+
 interface ProjectProps {
   title: string;
   description: string;
@@ -16,7 +18,11 @@ const ProjectCard: React.FC<ProjectProps> = ({
   image,
 }) => {
   return (
-    <div className="group flex flex-col bg-[#1A1A1A] border border-[#2c2c2c] rounded-lg overflow-hidden shadow-md transition-all duration-300 hover:bg-[#202020] hover:-translate-y-1">
+    <motion.div
+      whileHover={{ y: -4 }}
+      transition={{ duration: 0.2, ease: 'easeOut' }}
+      className="group flex flex-col bg-[#1A1A1A] border border-[#2c2c2c] rounded-lg overflow-hidden shadow-md transition-colors duration-300 hover:bg-[#202020]"
+    >
       {/* Image */}
       {image && (
         <div className="w-full aspect-video overflow-hidden">
@@ -53,29 +59,33 @@ const ProjectCard: React.FC<ProjectProps> = ({
         {/* Links */}
         <div className="flex items-center gap-5 mt-auto">
           {github && (
-            <a
+            <motion.a
+              whileHover={{ x: 3 }}
+              transition={{ duration: 0.2, ease: 'easeOut' }}
               href={github}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm font-medium text-gray-300 hover:text-teal-400 transition-colors"
             >
               GitHub →
-            </a>
+            </motion.a>
           )}
 
           {demo && (
-            <a
+            <motion.a
+              whileHover={{ x: 3 }}
+              transition={{ duration: 0.2, ease: 'easeOut' }}
               href={demo}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm font-medium text-gray-300 hover:text-teal-400 transition-colors"
             >
               Live Demo →
-            </a>
+            </motion.a>
           )}
         </div>
       </div>
-    </div>
+    </motion.div>
   );
 };
 

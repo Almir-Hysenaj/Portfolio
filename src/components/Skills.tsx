@@ -1,3 +1,4 @@
+import { motion } from 'motion/react';
 import {
   FaPython,
   FaJs,
@@ -61,7 +62,7 @@ const skillCategories = [
 
 const Skills = () => {
   return (
-    <section id="skills" className="py-20 px-6 sm:px-8 md:px-20">
+    <section id="skills" className="scroll-mt-24 py-20 px-6 sm:px-8 md:px-20">
       <h2 className="text-white text-center text-[clamp(2rem,4vw,3rem)] font-bold tracking-tight mb-14">
         Technical Skills
       </h2>
@@ -78,13 +79,15 @@ const Skills = () => {
                 const Icon = skill.icon;
 
                 return (
-                  <div
+                  <motion.div
                     key={skill.name}
-                    className="flex items-center gap-3 px-5 py-3 rounded-lg border border-[#4d4d4d] bg-[#1A1A1A] text-gray-200 shadow-sm transition-all duration-200 hover:bg-[#252525] hover:border-gray-500 hover:-translate-y-1"
+                    whileHover={{ y: -4 }}
+                    transition={{ duration: 0.2, ease: 'easeOut' }}
+                    className="flex items-center gap-3 px-5 py-3 rounded-lg border border-[#4d4d4d] bg-[#1A1A1A] text-gray-200 shadow-sm transition-colors duration-200 hover:bg-[#252525] hover:border-gray-500"
                   >
                     {Icon && <Icon className="w-5 h-5 text-teal-500" />}
                     <span className="font-medium">{skill.name}</span>
-                  </div>
+                  </motion.div>
                 );
               })}
             </div>

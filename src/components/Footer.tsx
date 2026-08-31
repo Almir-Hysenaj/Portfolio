@@ -1,3 +1,4 @@
+import { motion } from 'motion/react';
 import { FaEnvelope, FaGithub, FaLinkedin, FaFilePdf } from 'react-icons/fa';
 import CV from '../assets/CV.pdf';
 
@@ -11,16 +12,20 @@ const Footer = () => {
 
         <div className="flex flex-wrap justify-center gap-5 sm:gap-7">
           {/* Email */}
-          <a
+          <motion.a
+            whileHover={{ y: -2 }}
+            transition={{ duration: 0.2, ease: 'easeOut' }}
             href="mailto:almir.hysenaj@outlook.com"
             className="flex items-center gap-2 text-sm text-gray-400 hover:text-teal-400 transition-colors"
           >
             <FaEnvelope className="w-4 h-4" />
             <span>Email</span>
-          </a>
+          </motion.a>
 
           {/* GitHub */}
-          <a
+          <motion.a
+            whileHover={{ y: -2 }}
+            transition={{ duration: 0.2, ease: 'easeOut' }}
             href="https://github.com/Almir-Hysenaj"
             target="_blank"
             rel="noopener noreferrer"
@@ -28,10 +33,12 @@ const Footer = () => {
           >
             <FaGithub className="w-4 h-4" />
             <span>GitHub</span>
-          </a>
+          </motion.a>
 
           {/* LinkedIn */}
-          <a
+          <motion.a
+            whileHover={{ y: -2 }}
+            transition={{ duration: 0.2, ease: 'easeOut' }}
             href="https://www.linkedin.com/in/almir-hysenaj-84b20629a/"
             target="_blank"
             rel="noopener noreferrer"
@@ -39,10 +46,12 @@ const Footer = () => {
           >
             <FaLinkedin className="w-4 h-4" />
             <span>LinkedIn</span>
-          </a>
+          </motion.a>
 
           {/* CV */}
-          <a
+          <motion.a
+            whileHover={{ y: -2 }}
+            transition={{ duration: 0.2, ease: 'easeOut' }}
             href={CV}
             target="_blank"
             rel="noopener noreferrer"
@@ -50,7 +59,7 @@ const Footer = () => {
           >
             <FaFilePdf className="w-4 h-4" />
             <span>CV</span>
-          </a>
+          </motion.a>
         </div>
       </div>
     </footer>
