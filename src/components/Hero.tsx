@@ -87,7 +87,7 @@ const Hero: React.FC = () => {
             whileHover={{ y: -2 }}
             whileTap={{ scale: 0.97 }}
             href="mailto:almir.hysenaj@outlook.com"
-            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-gray-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-teal-400 transition-colors"
           >
             <FaEnvelope />
             <span>Email</span>
@@ -99,7 +99,7 @@ const Hero: React.FC = () => {
             href="https://github.com/Almir-Hysenaj"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-gray-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-teal-400 transition-colors"
           >
             <FaGithub />
             <span>GitHub</span>
@@ -111,7 +111,7 @@ const Hero: React.FC = () => {
             href="https://www.linkedin.com/in/almir-hysenaj-84b20629a/"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-gray-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-teal-400 transition-colors"
           >
             <FaLinkedin />
             <span>LinkedIn</span>
@@ -123,7 +123,7 @@ const Hero: React.FC = () => {
             href={CV}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-gray-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base text-gray-300 hover:text-teal-400 transition-colors"
           >
             <FaFilePdf />
             <span>CV</span>
