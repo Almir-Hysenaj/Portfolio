@@ -1,6 +1,5 @@
-import WordleImage from '../assets/projects/wordle.png';
-import WeatherAppImage from '../assets/projects/weather-app.png';
 import MealRecommendationImage from '../assets/projects/meal-recommendation.png';
+import JobMarketImage from '../assets/projects/job-market-analyser.png';
 
 export const projects = [
   {
@@ -23,21 +22,11 @@ export const projects = [
     image: MealRecommendationImage,
   },
   {
-    title: 'Wordle Clone',
+    title: 'UK Job Market Analyser',
     description:
-      'A recreation of the popular Wordle game with a responsive interface and API integration.',
-    tech: ['React', 'TypeScript', 'Tailwind CSS', 'API'],
-    github: 'https://github.com/Almir-Hysenaj/Wordle',
-    demo: 'https://almir-hysenaj.github.io/Wordle/',
-    image: WordleImage,
-  },
-  {
-    title: 'Weather App',
-    description:
-      'A responsive weather application that displays current weather information for locations using an external API.',
-    tech: ['React', 'TypeScript', 'Tailwind CSS', 'API'],
-    github: 'https://github.com/Almir-Hysenaj/Weather-App',
-    demo: 'https://almir-hysenaj.github.io/Weather-App/',
-    image: WeatherAppImage,
+      'A Python data analysis project that collects software developer job listings and analyses technology demand, salaries, and locations.',
+    tech: ['Python', 'Pandas', 'Matplotlib'],
+    github: 'https://github.com/Almir-Hysenaj/job-market-analyser',
+    image: JobMarketImage,
   },
 ];
